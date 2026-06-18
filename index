@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kurma Ajwa Pilihan Terbaik | AB Concept Store</title>
+
+
+
+<meta name="description" content="Kurma Ajwa Premium siap santap tanpa cuci. Di-QC per butir. Cocok untuk sahur, berbuka, ASI booster, tahnik bayi, MPASI, dan hadiah untuk orang tercinta.">
+
+
+
+<style>
+
+\*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+}
+
+
+
+body{
+
+font-family:'Segoe UI',sans-serif;
+
+background:#0c0c0c;
+
+color:#fff;
+
+line-height:1.8;
+
+}
+
+
+
+.container{
+
+max-width:1100px;
+
+margin:auto;
+
+padding:20px;
+
+}
+
+
+
+.hero{
+
+text-align:center;
+
+padding:70px 20px;
+
+}
+
+
+
+.hero h1{
+
+font-size:70px;
+
+color:#d4af37;
+
+font-weight:700;
+
+}
+
+
+
+.hero h2{
+
+font-size:30px;
+
+margin-top:10px;
+
+}
+
+
+
+.subtitle{
+
+color:#ddd;
+
+font-size:20px;
+
+margin-top:15px;
+
+}
+
+
+
+.button{
+
+display:inline-block;
+
+background:#25D366;
+
+color:white;
+
+text-decoration:none;
+
+padding:18px 35px;
+
+margin-top:30px;
+
+border-radius:50px;
+
+font-size:22px;
+
+font-weight:bold;
+
+}
+
+
+
+.section{
+
+margin-top:40px;
+
+background:#171717;
+
+padding:35px;
+
+border-radius:20px;
+
+}
+
+
+
+.section h2{
+
+color:#d4af37;
+
+margin-bottom:20px;
+
+font-size:35px;
+
+}
+
+
+
+.grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:20px;
+
+}
+
+
+
+.card{
+
+background:#222;
+
+padding:20px;
+
+border-radius:15px;
+
+}
+
+
+
+.gallery{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:15px;
+
+}
+
+
+
+.gallery img{
+
+width:100%;
+
+border-radius:15px;
+
+}
+
+
+
+.price{
+
+text-align:center;
+
+background:#d4af37;
+
+color:black;
+
+padding:30px;
+
+border-radius:20px;
+
+font-size:32px;
+
+font-weight:bold;
+
+}
+
+
+
+.hadits{
+
+font-size:22px;
+
+font-style:italic;
+
+color:#f5f5f5;
+
+}
+
+
+
+.testimonial{
+
+background:#222;
+
+padding:25px;
+
+border-radius:15px;
+
+margin-bottom:15px;
+
+}
+
+
+
+.footer{
+
+text-align:center;
+
+margin-top:50px;
+
+padding-bottom:50px;
+
+color:#bbb;
+
+}
+
+
+
+.whatsapp{
+
+position:fixed;
+
+bottom:20px;
+
+right:20px;
+
+background:#25D366;
+
+color:white;
+
+padding:18px 25px;
+
+border-radius:50px;
+
+font-size:20px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+box-shadow:0 0 20px rgba(0,0,0,.5);
+
+}
+
+</style>
+
+</head>
+
+
+
+<body>
+
+
+
+<div class="container">
+
+
+
+<div class="hero">
+
+
+
+<h1>🌴 KURMA AJWA</h1>
+
+
+
+<h2>PILIHAN TERBAIK</h2>
+
+
+
+<div class="subtitle">
+
+Kurma Nabi Premium<br>
+
+Siap Santap Tanpa Cuci
+
+<br><br>
+
+By @abconceptstore
+
+</div>
+
+
+
+<a class="button"
+
+href="https://wa.me/628996142799?text=Assalamualaikum,%20saya%20ingin%20memesan%20Kurma%20Ajwa">
+
+📲 Pesan Sekarang
+
+</a>
+
+
+
+</div>
+
+
+
+<div class="section">
+
+
+
+<h2>Kenapa Memilih Ajwa Kami?</h2>
+
+
+
+<div class="grid">
+
+
+
+<div class="card">
+
+✅ Di-QC per butir, bukan sekadar timbang dan repack.
+
+</div>
+
+
+
+<div class="card">
+
+✅ Siap dimakan tanpa repot cuci-cuci.
+
+</div>
+
+
+
+<div class="card">
+
+✅ Manis alami, lembut, dan berkualitas.
+
+</div>
+
+
+
+<div class="card">
+
+✅ Bersih dan higienis.
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="section">
+
+
+
+<h2>Cocok Untuk</h2>
+
+
+
+<div class="grid">
+
+
+
+<div class="card">☀️ Sarapan \& Sahur</div>
+
+<div class="card">🌙 Berbuka Puasa</div>
+
+<div class="card">🤱 ASI Booster</div>
+
+<div class="card">👶 Tahnik Bayi</div>
+
+<div class="card">🍚 MPASI</div>
+
+<div class="card">❤️ Recovery Pasca Melahirkan</div>
+
+<div class="card">📿 Ruqyah \& Ikhtiar</div>
+
+<div class="card">🎁 Hadiah Untuk Orang Tercinta</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="section">
+
+
+
+<h2>Hadits Tentang Kurma Ajwa</h2>
+
+
+
+<div class="hadits">
+
+
+
+"Barangsiapa memakan tujuh butir kurma Ajwa pada pagi hari,
+
+maka pada hari itu ia tidak akan terkena racun dan sihir."
+
+
+
+<br><br>
+
+
+
+(HR. Bukhari dan Muslim)
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="section">
+
+
+
+<h2>Galeri Kurma Ajwa</h2>
+
+
+
+<div class="gallery">
+
+
+
+<img src="images/madinah1.jpg">
+
+<img src="images/madinah2.jpg">
+
+<img src="images/madinah3.jpg">
+
+<img src="images/madinah4.jpg">
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="section">
+
+
+
+<h2>Harga Spesial</h2>
+
+
+
+<div class="grid">
+
+
+
+<div class="price">
+
+500 Gram
+
+<br><br>
+
+Rp150.000
+
+</div>
+
+
+
+<div class="price">
+
+1 Kg
+
+<br><br>
+
+Rp265.000
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="section">
+
+
+
+<h2>Stok Terbatas</h2>
+
+
+
+Per pagi ini ready ±3 kg.<br>
+
+
+
+Sebagian sudah dibooking.<br>
+
+
+
+Stok berjalan terus, semoga rezeki 🤲
+
+
+
+</div>
+
+
+
+<div class="section">
+
+
+
+<h2>Testimoni</h2>
+
+
+
+<div class="testimonial">
+
+⭐⭐⭐⭐⭐<br><br>
+
+
+
+"Alhamdulillah kurmanya enak, lembut dan siap makan tanpa cuci."
+
+</div>
+
+
+
+<div class="testimonial">
+
+⭐⭐⭐⭐⭐<br><br>
+
+
+
+"Sudah repeat order berkali-kali, kualitas selalu terjaga."
+
+</div>
+
+
+
+</div>
+
+
+
+<div class="footer">
+
+
+
+AB Concept Store<br>
+
+WhatsApp : 0899-6142-799
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+<a class="whatsapp"
+
+href="https://wa.me/628996142799?text=Assalamualaikum,%20saya%20ingin%20memesan%20Kurma%20Ajwa">
+
+💬 Order via WhatsApp
+
+</a>
+
+
+
+</body>
+
+</html>
+
